@@ -17,11 +17,9 @@ import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 
 import org.apache.commons.lang3.StringUtils;
-import org.junit.After;
-import org.junit.Before;
-import org.junit.Rule;
-import org.junit.Test;
-import org.junit.rules.ExpectedException;
+import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Test;
 import org.mockito.Mock;
 import org.mockito.MockedStatic;
 import org.mockito.MockitoAnnotations;
@@ -38,11 +36,6 @@ import com.fasterxml.jackson.databind.ObjectMapper;
  */
 public class OpenAPIControllerTest extends WeldBaseTest {
 
-    /**
-     * The Expected exception.
-     */
-    @Rule
-    public ExpectedException expectedException = ExpectedException.none();
 
     private OpenAPIController controller;
     private AutoCloseable mocks;
@@ -66,7 +59,7 @@ public class OpenAPIControllerTest extends WeldBaseTest {
     private static final String TEST_URL = "http://test.com";
     private static final String OPENAPI_JSON_ERROR = "OpenAPI JSON should not be null";
 
-    @Before
+    @BeforeEach
     public void setUp() throws Exception {
         mocks = MockitoAnnotations.openMocks(this);
         controller = new OpenAPIController();
@@ -93,7 +86,7 @@ public class OpenAPIControllerTest extends WeldBaseTest {
      *
      * @throws Exception the exception
      */
-    @After
+    @AfterEach
     public void tearDown() throws Exception {
         if (mockedPropertiesProvider != null) {
             mockedPropertiesProvider.close();
