@@ -25,7 +25,6 @@ import org.mockito.MockedStatic;
 import org.mockito.MockitoAnnotations;
 import org.openbravo.base.session.OBPropertiesProvider;
 import org.openbravo.base.weld.WeldUtils;
-import org.openbravo.base.weld.test.WeldBaseTest;
 
 import com.etendoerp.openapi.model.OpenAPIEndpoint;
 import com.fasterxml.jackson.databind.JsonNode;
@@ -34,7 +33,7 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 /**
  * Open api controller test class.
  */
-public class OpenAPIControllerTest extends WeldBaseTest {
+public class OpenAPIControllerTest {
 
 
     private OpenAPIController controller;
