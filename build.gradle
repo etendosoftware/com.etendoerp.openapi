@@ -53,8 +53,8 @@ repositories {
 */
 dependencies {
     // Swagger-Core Dependencies
-    implementation('io.swagger.core.v3:swagger-jaxrs2:2.1.13')
-    implementation('io.swagger.core.v3:swagger-annotations:2.1.13')
-    implementation('io.swagger.core.v3:swagger-models:2.1.13')
+    implementation('io.swagger.core.v3:swagger-integration-jakarta:2.1.13')
+    implementation('io.swagger.core.v3:swagger-annotations-jakarta:2.1.13')
+    implementation('io.swagger.core.v3:swagger-models-jakarta:2.1.13')
     implementation('com.etendoerp.platform:etendo-core:[27.1.0,27.2.0)')
 }
